@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Quiz</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Question {{ q_num }} / {{ total }}</h2>
+
+<p>{{ question.question }}</p>
+
+<form method="POST">
+
+{% for option in question.options %}
+
+<label>
+<input type="radio" name="answer" value="{{ option }}" required>
+{{ option }}
+</label>
+<br>
+
+{% endfor %}
+
+<br>
+<button type="submit">Next</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

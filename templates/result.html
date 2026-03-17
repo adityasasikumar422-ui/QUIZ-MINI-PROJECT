@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Quiz Result</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Quiz Completed</h1>
+
+<h2>Your Score: {{ score }} / {{ total }}</h2>
+
+<a href="/restart">
+<button>Restart Quiz</button>
+</a>
+
+</div>
+
+</body>
+</html>
